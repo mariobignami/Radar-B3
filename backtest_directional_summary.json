@@ -1,1020 +1,1020 @@
 {
-  "tests": 3500,
-  "test_days": 35,
-  "directional_accuracy": 56.057142857142864,
-  "mae_percent": 2.240287768132715,
-  "buy_precision_55": 54.48092280390418,
-  "sell_precision_45": 59.01960784313726,
-  "buy_signals_55": 1127,
-  "sell_signals_45": 2040,
-  "mean_predicted_return_percent": -0.1560156453250333,
-  "mean_real_return_percent": 0.0471962540490223,
-  "recent_accuracy_20d": 53.800000000000004,
-  "recent_accuracy_60d": 56.057142857142864,
+  "tests": 3400,
+  "test_days": 34,
+  "directional_accuracy": 56.529411764705884,
+  "mae_percent": 2.3027046491346552,
+  "buy_precision_55": 51.81598062953995,
+  "sell_precision_45": 58.70044052863436,
+  "buy_signals_55": 826,
+  "sell_signals_45": 1816,
+  "mean_predicted_return_percent": -0.2649635829094522,
+  "mean_real_return_percent": -0.012586735620478698,
+  "recent_accuracy_20d": 60.95,
+  "recent_accuracy_60d": 56.529411764705884,
   "regime_metrics": [
     {
       "trend_regime": "Lateral",
-      "tests": 734,
-      "directional_accuracy": 64.44141689373298,
-      "mae_percent": 2.580956882736989,
-      "mean_probability_up": 0.44179810336960507,
-      "mean_real_return_percent": -0.003744876626111961
+      "tests": 728,
+      "directional_accuracy": 64.83516483516483,
+      "mae_percent": 2.7086517319923886,
+      "mean_probability_up": 0.4446543761714532,
+      "mean_real_return_percent": -0.03005832955349167
     },
     {
       "trend_regime": "Alta",
-      "tests": 527,
-      "directional_accuracy": 55.787476280834916,
-      "mae_percent": 1.9925740774064618,
-      "mean_probability_up": 0.46607780357368966,
-      "mean_real_return_percent": -0.2321487803977397
+      "tests": 523,
+      "directional_accuracy": 59.46462715105163,
+      "mae_percent": 1.9864723434007105,
+      "mean_probability_up": 0.4664292784011851,
+      "mean_real_return_percent": -0.24972359148870174
     },
     {
       "trend_regime": "Baixa",
-      "tests": 2239,
-      "directional_accuracy": 53.37204108977222,
-      "mae_percent": 2.1869130405280695,
-      "mean_probability_up": 0.45846157689759365,
-      "mean_real_return_percent": 0.12964628668367714
+      "tests": 2149,
+      "directional_accuracy": 53.00139599813867,
+      "mae_percent": 2.2421462589896684,
+      "mean_probability_up": 0.44551719605871176,
+      "mean_real_return_percent": 0.051043741811961585
     }
   ],
   "company_metrics": [
     {
-      "company": "AMER3",
-      "tests": 35,
-      "directional_accuracy": 77.14285714285715,
-      "mae_percent": 3.0950509803866915,
-      "mean_probability_up": 0.45857628673769973,
-      "mean_real_return_percent": -0.676958194128887
-    },
-    {
-      "company": "MGLU3",
-      "tests": 35,
-      "directional_accuracy": 77.14285714285715,
-      "mae_percent": 4.824560008790395,
-      "mean_probability_up": 0.4715069093561025,
-      "mean_real_return_percent": 1.4185188342781945
-    },
-    {
-      "company": "INTB3",
-      "tests": 35,
-      "directional_accuracy": 71.42857142857143,
-      "mae_percent": 1.8000769965438008,
-      "mean_probability_up": 0.4665898940653006,
-      "mean_real_return_percent": 0.32980063436893936
-    },
-    {
-      "company": "BMGB4",
-      "tests": 35,
-      "directional_accuracy": 68.57142857142857,
-      "mae_percent": 1.5739824433329923,
-      "mean_probability_up": 0.4460497800746841,
-      "mean_real_return_percent": -0.22534173750913586
+      "company": "COGN3",
+      "tests": 34,
+      "directional_accuracy": 79.41176470588235,
+      "mae_percent": 2.56478820516355,
+      "mean_probability_up": 0.44717103456960383,
+      "mean_real_return_percent": 0.37819302332453786
     },
     {
       "company": "DXCO3",
-      "tests": 35,
-      "directional_accuracy": 68.57142857142857,
-      "mae_percent": 2.1808335151821585,
-      "mean_probability_up": 0.473374029041355,
-      "mean_real_return_percent": -0.27059069467087327
-    },
-    {
-      "company": "RAPT4",
-      "tests": 35,
-      "directional_accuracy": 68.57142857142857,
-      "mae_percent": 2.5902339566237083,
-      "mean_probability_up": 0.47040971558484523,
-      "mean_real_return_percent": 0.13082937199525582
-    },
-    {
-      "company": "CSNA3",
-      "tests": 35,
-      "directional_accuracy": 65.71428571428571,
-      "mae_percent": 4.019614668589758,
-      "mean_probability_up": 0.44677302949645614,
-      "mean_real_return_percent": -0.794814579200605
-    },
-    {
-      "company": "WEGE3",
-      "tests": 35,
-      "directional_accuracy": 65.71428571428571,
-      "mae_percent": 1.1142467294416072,
-      "mean_probability_up": 0.4720972541409157,
-      "mean_real_return_percent": -0.037218246373751054
-    },
-    {
-      "company": "LJQQ3",
-      "tests": 35,
-      "directional_accuracy": 65.71428571428571,
-      "mae_percent": 5.345389436577871,
-      "mean_probability_up": 0.46604233926172883,
-      "mean_real_return_percent": 0.19639347298252371
-    },
-    {
-      "company": "BBDC4",
-      "tests": 35,
-      "directional_accuracy": 65.71428571428571,
-      "mae_percent": 1.7051515121005516,
-      "mean_probability_up": 0.448336747713898,
-      "mean_real_return_percent": 0.07251640653422496
-    },
-    {
-      "company": "SLCE3",
-      "tests": 35,
-      "directional_accuracy": 65.71428571428571,
-      "mae_percent": 1.6777794143108242,
-      "mean_probability_up": 0.4579559624290992,
-      "mean_real_return_percent": 0.13596770280436932
-    },
-    {
-      "company": "COGN3",
-      "tests": 35,
-      "directional_accuracy": 65.71428571428571,
-      "mae_percent": 2.843822284441304,
-      "mean_probability_up": 0.4638488427846258,
-      "mean_real_return_percent": 0.484804221035349
-    },
-    {
-      "company": "RECV3",
-      "tests": 35,
-      "directional_accuracy": 65.71428571428571,
-      "mae_percent": 1.7910140367922762,
-      "mean_probability_up": 0.4491883567716851,
-      "mean_real_return_percent": -0.05210614980760475
-    },
-    {
-      "company": "HAPV3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 4.536263412524443,
-      "mean_probability_up": 0.44868101855077874,
-      "mean_real_return_percent": 0.6106782028319713
+      "tests": 34,
+      "directional_accuracy": 76.47058823529412,
+      "mae_percent": 2.1547832897886288,
+      "mean_probability_up": 0.46500695897434197,
+      "mean_real_return_percent": -0.3418002891442118
     },
     {
       "company": "BBAS3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 2.5998206184832027,
-      "mean_probability_up": 0.44863710926631806,
-      "mean_real_return_percent": -0.3543576808123453
-    },
-    {
-      "company": "BOVA11",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 1.0304241411928974,
-      "mean_probability_up": 0.45787073381119736,
-      "mean_real_return_percent": 0.007811218606422913
-    },
-    {
-      "company": "ECOR3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 3.375578217245332,
-      "mean_probability_up": 0.46273231006607407,
-      "mean_real_return_percent": 0.9245358208398304
-    },
-    {
-      "company": "BHIA3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 3.581239622908375,
-      "mean_probability_up": 0.4555633303504528,
-      "mean_real_return_percent": -0.7094976853543778
-    },
-    {
-      "company": "ANIM3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 2.9625548323921627,
-      "mean_probability_up": 0.46201903677698275,
-      "mean_real_return_percent": 0.5467628476244709
-    },
-    {
-      "company": "PCAR3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 4.534397645227133,
-      "mean_probability_up": 0.44454198679821044,
-      "mean_real_return_percent": 1.7158507412696302
-    },
-    {
-      "company": "RENT3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 2.972122603250331,
-      "mean_probability_up": 0.4500818431617799,
-      "mean_real_return_percent": -0.08811818198502795
-    },
-    {
-      "company": "SANB11",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 1.161841638453004,
-      "mean_probability_up": 0.46714681949214726,
-      "mean_real_return_percent": 0.19852869361034856
-    },
-    {
-      "company": "TTEN3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 1.6377402967484926,
-      "mean_probability_up": 0.45875778481718005,
-      "mean_real_return_percent": 0.3231824041440037
-    },
-    {
-      "company": "LWSA3",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 2.2721512918131714,
-      "mean_probability_up": 0.4648190992508679,
-      "mean_real_return_percent": -0.20133211497360312
-    },
-    {
-      "company": "EQTL3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 1.639302766541575,
-      "mean_probability_up": 0.46131328765241303,
-      "mean_real_return_percent": 0.09303697805005492
-    },
-    {
-      "company": "ENGI11",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 1.5847967486734549,
-      "mean_probability_up": 0.45838030354078074,
-      "mean_real_return_percent": 0.21615767003683364
-    },
-    {
-      "company": "LOGG3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 1.8563929199293414,
-      "mean_probability_up": 0.45334577735609727,
-      "mean_real_return_percent": -0.03722853782237577
-    },
-    {
-      "company": "CVCB3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 3.5715749055912966,
-      "mean_probability_up": 0.4750644960518457,
-      "mean_real_return_percent": -0.7571939889369707
-    },
-    {
-      "company": "CMIN3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 2.0865529153558393,
-      "mean_probability_up": 0.4458409697260773,
-      "mean_real_return_percent": -0.03154927736646114
-    },
-    {
-      "company": "CSAN3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 3.717065918874819,
-      "mean_probability_up": 0.46161931381170007,
-      "mean_real_return_percent": 0.551298454072383
-    },
-    {
-      "company": "SIMH3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 4.5943402421938915,
-      "mean_probability_up": 0.48187635880743107,
-      "mean_real_return_percent": 0.04958071496749562
+      "tests": 34,
+      "directional_accuracy": 73.52941176470588,
+      "mae_percent": 2.2437435595433084,
+      "mean_probability_up": 0.4358020112361406,
+      "mean_real_return_percent": -0.3458934730821141
     },
     {
       "company": "QUAL3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 2.572044152430237,
-      "mean_probability_up": 0.47339418704533187,
-      "mean_real_return_percent": 0.4161906779630267
-    },
-    {
-      "company": "VULC3",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 1.8849030327094807,
-      "mean_probability_up": 0.46213054255073455,
-      "mean_real_return_percent": -0.9683684976873339
-    },
-    {
-      "company": "BRAP4",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.4383890485526478,
-      "mean_probability_up": 0.4160576635465353,
-      "mean_real_return_percent": -0.5736367254203601
-    },
-    {
-      "company": "ABEV3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 0.9192496886345585,
-      "mean_probability_up": 0.47321787053301656,
-      "mean_real_return_percent": 0.0005840841626086098
-    },
-    {
-      "company": "BRKM5",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 4.461195517428008,
-      "mean_probability_up": 0.42374296967068903,
-      "mean_real_return_percent": -1.7962628935995302
-    },
-    {
-      "company": "GMAT3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 2.1940497514098323,
-      "mean_probability_up": 0.44316575785297474,
-      "mean_real_return_percent": 0.3874974565029749
-    },
-    {
-      "company": "B3SA3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 2.275948128229735,
-      "mean_probability_up": 0.4565059897072619,
-      "mean_real_return_percent": 0.2392565685268644
-    },
-    {
-      "company": "ASAI3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 2.6987969904787796,
-      "mean_probability_up": 0.44474521634879083,
-      "mean_real_return_percent": 0.6091803337126513
-    },
-    {
-      "company": "RDOR3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.297180101012773,
-      "mean_probability_up": 0.4615715176166406,
-      "mean_real_return_percent": 0.3037461154247218
-    },
-    {
-      "company": "UGPA3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.8034629947628753,
-      "mean_probability_up": 0.43725879793211997,
-      "mean_real_return_percent": 0.4195587257953776
-    },
-    {
-      "company": "PRIO3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.902328200885659,
-      "mean_probability_up": 0.44830793535847047,
-      "mean_real_return_percent": 0.0014683346759054013
-    },
-    {
-      "company": "SMTO3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 2.055130541260964,
-      "mean_probability_up": 0.4273746066871037,
-      "mean_real_return_percent": -0.48138352169850224
-    },
-    {
-      "company": "SUZB3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.4044842847180028,
-      "mean_probability_up": 0.4716780331250962,
-      "mean_real_return_percent": -0.19774215269128323
-    },
-    {
-      "company": "ENEV3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.2633474551985355,
-      "mean_probability_up": 0.46828291265083827,
-      "mean_real_return_percent": 0.03423496356792607
-    },
-    {
-      "company": "HYPE3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.7238139410662559,
-      "mean_probability_up": 0.46889109590923256,
-      "mean_real_return_percent": 0.0550720077535722
-    },
-    {
-      "company": "LEVE3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.3285722074428647,
-      "mean_probability_up": 0.4458451777155693,
-      "mean_real_return_percent": 0.1625649725237288
-    },
-    {
-      "company": "MOTV3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.4563034474708785,
-      "mean_probability_up": 0.4660090317702581,
-      "mean_real_return_percent": 0.24202472015784957
-    },
-    {
-      "company": "EZTC3",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 2.6473258916175855,
-      "mean_probability_up": 0.4782943864647862,
-      "mean_real_return_percent": 0.08968995225651406
-    },
-    {
-      "company": "ITUB4",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 1.2146553683977988,
-      "mean_probability_up": 0.45413327612882576,
-      "mean_real_return_percent": -0.05841602285028916
-    },
-    {
-      "company": "TOTS3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.979510353570981,
-      "mean_probability_up": 0.4628870024594383,
-      "mean_real_return_percent": -0.07949593389007749
-    },
-    {
-      "company": "ALPA4",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 2.0280669439325996,
-      "mean_probability_up": 0.461278409246665,
-      "mean_real_return_percent": -0.7781719684388139
-    },
-    {
-      "company": "ALOS3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.48647227304952,
-      "mean_probability_up": 0.453831900463855,
-      "mean_real_return_percent": 0.19416611069858178
-    },
-    {
-      "company": "VIVA3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 2.425318400225929,
-      "mean_probability_up": 0.4678696563189275,
-      "mean_real_return_percent": -0.6260799299133121
-    },
-    {
-      "company": "GOAU4",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.6015593996182507,
-      "mean_probability_up": 0.46897248762236315,
-      "mean_real_return_percent": 0.27174718927723956
-    },
-    {
-      "company": "IGTI11",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.7257927609874035,
-      "mean_probability_up": 0.4652105474445199,
-      "mean_real_return_percent": -0.036111476309848976
-    },
-    {
-      "company": "MDIA3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.640241071316041,
-      "mean_probability_up": 0.4493033113502133,
-      "mean_real_return_percent": -0.2525377966021277
-    },
-    {
-      "company": "MRVE3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 3.8418087572083146,
-      "mean_probability_up": 0.4636232858371586,
-      "mean_real_return_percent": 0.2629188533537352
-    },
-    {
-      "company": "MOVI3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 4.778106266508405,
-      "mean_probability_up": 0.4561114795499949,
-      "mean_real_return_percent": 0.08336490159460258
-    },
-    {
-      "company": "SBSP3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.399684760173547,
-      "mean_probability_up": 0.47858271536656627,
-      "mean_real_return_percent": 0.18833010672355543
-    },
-    {
-      "company": "IRBR3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.6064821854391707,
-      "mean_probability_up": 0.47021729339056656,
-      "mean_real_return_percent": 0.06809572756504766
-    },
-    {
-      "company": "BMOB3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.821875799340417,
-      "mean_probability_up": 0.4569500309764563,
-      "mean_real_return_percent": 0.2047290605987654
-    },
-    {
-      "company": "BBSE3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.2560795110505474,
-      "mean_probability_up": 0.4365217723331159,
-      "mean_real_return_percent": -0.04096597410172796
-    },
-    {
-      "company": "MULT3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 1.8827616827594345,
-      "mean_probability_up": 0.4677367552534983,
-      "mean_real_return_percent": 0.1516227302226961
-    },
-    {
-      "company": "CYRE3",
-      "tests": 35,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 2.922141883981435,
-      "mean_probability_up": 0.45600866578600324,
-      "mean_real_return_percent": 0.17085974311852578
-    },
-    {
-      "company": "DIRR3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.3618962885012684,
-      "mean_probability_up": 0.43740922965951073,
-      "mean_real_return_percent": 0.07638345149838739
-    },
-    {
-      "company": "CURY3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.572219655439016,
-      "mean_probability_up": 0.439125587973958,
-      "mean_real_return_percent": 0.07738104308065191
-    },
-    {
-      "company": "CXSE3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.4449448790070736,
-      "mean_probability_up": 0.4470278646518029,
-      "mean_real_return_percent": -0.1783411845623219
-    },
-    {
-      "company": "VIVT3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.3355980603358037,
-      "mean_probability_up": 0.4471533489960949,
-      "mean_real_return_percent": 0.3803977092681156
-    },
-    {
-      "company": "USIM5",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.1137531347237215,
-      "mean_probability_up": 0.4572470000234099,
-      "mean_real_return_percent": -0.17059150577090254
-    },
-    {
-      "company": "TIMS3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.4982579080564604,
-      "mean_probability_up": 0.4624812564722322,
-      "mean_real_return_percent": 0.3169600854487793
-    },
-    {
-      "company": "VALE3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.5886331726464729,
-      "mean_probability_up": 0.4133927608100698,
-      "mean_real_return_percent": -0.4646302493953316
-    },
-    {
-      "company": "YDUQ3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 3.172644767640645,
-      "mean_probability_up": 0.43772318787710546,
-      "mean_real_return_percent": 0.4500643448219357
-    },
-    {
-      "company": "VAMO3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 3.9832655955907925,
-      "mean_probability_up": 0.4686802609224288,
-      "mean_real_return_percent": 0.394631005433367
-    },
-    {
-      "company": "RAIL3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.534946980150496,
-      "mean_probability_up": 0.47170841347720927,
-      "mean_real_return_percent": 0.32930063449390473
-    },
-    {
-      "company": "TAEE11",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 0.9045010191015083,
-      "mean_probability_up": 0.46011174096320046,
-      "mean_real_return_percent": 0.0019382982717898653
-    },
-    {
-      "company": "RADL3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.6462528949981947,
-      "mean_probability_up": 0.4651165328305167,
-      "mean_real_return_percent": 0.2738751175996782
-    },
-    {
-      "company": "GGBR4",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.52603874396891,
-      "mean_probability_up": 0.47208474376944054,
-      "mean_real_return_percent": 0.20139280165673074
-    },
-    {
-      "company": "VBBR3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.130360138202099,
-      "mean_probability_up": 0.44740554322683734,
-      "mean_real_return_percent": 0.492611291709722
-    },
-    {
-      "company": "POMO4",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.2175821133390206,
-      "mean_probability_up": 0.4538928839657194,
-      "mean_real_return_percent": -0.45019942764605886
+      "tests": 34,
+      "directional_accuracy": 73.52941176470588,
+      "mae_percent": 2.4992126411136155,
+      "mean_probability_up": 0.4736082221420923,
+      "mean_real_return_percent": 0.34673231711105273
     },
     {
       "company": "KLBN11",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.4826104798504607,
-      "mean_probability_up": 0.4574684725202639,
-      "mean_real_return_percent": -0.624638396559187
-    },
-    {
-      "company": "SMFT3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.2276146134594095,
-      "mean_probability_up": 0.44088746680582,
-      "mean_real_return_percent": 0.43263431949365533
-    },
-    {
-      "company": "LREN3",
-      "tests": 35,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 2.449152731516588,
-      "mean_probability_up": 0.4593853237168496,
-      "mean_real_return_percent": -0.38297477203758695
-    },
-    {
-      "company": "BPAC11",
-      "tests": 35,
-      "directional_accuracy": 48.57142857142857,
-      "mae_percent": 2.3683065176393265,
-      "mean_probability_up": 0.45787207320130435,
-      "mean_real_return_percent": 0.004660062578669663
-    },
-    {
-      "company": "ORVR3",
-      "tests": 35,
-      "directional_accuracy": 48.57142857142857,
-      "mae_percent": 1.6493353661068149,
-      "mean_probability_up": 0.4637993335938948,
-      "mean_real_return_percent": -0.014350578707722824
-    },
-    {
-      "company": "PETR3",
-      "tests": 35,
-      "directional_accuracy": 48.57142857142857,
-      "mae_percent": 1.6987887465702218,
-      "mean_probability_up": 0.43855410708766224,
-      "mean_real_return_percent": -0.0715287780047686
-    },
-    {
-      "company": "RANI3",
-      "tests": 35,
-      "directional_accuracy": 48.57142857142857,
-      "mae_percent": 1.4064808710388785,
-      "mean_probability_up": 0.4735029472942815,
-      "mean_real_return_percent": -0.48773948284908203
-    },
-    {
-      "company": "AURE3",
-      "tests": 35,
-      "directional_accuracy": 48.57142857142857,
-      "mae_percent": 1.7335323749392848,
-      "mean_probability_up": 0.4551526894785128,
-      "mean_real_return_percent": 0.11167151772732183
-    },
-    {
-      "company": "CBAV3",
-      "tests": 35,
-      "directional_accuracy": 48.57142857142857,
-      "mae_percent": 0.32962838344717743,
-      "mean_probability_up": 0.44744932973489293,
-      "mean_real_return_percent": 0.07844841832305097
-    },
-    {
-      "company": "CEAB3",
-      "tests": 35,
-      "directional_accuracy": 48.57142857142857,
-      "mae_percent": 3.5725792171306967,
-      "mean_probability_up": 0.44624305527726776,
-      "mean_real_return_percent": -0.3760148941415349
-    },
-    {
-      "company": "CSMG3",
-      "tests": 35,
-      "directional_accuracy": 45.714285714285715,
-      "mae_percent": 2.009409819346285,
-      "mean_probability_up": 0.457064227833476,
-      "mean_real_return_percent": 0.36339665246360786
-    },
-    {
-      "company": "CMIG4",
-      "tests": 35,
-      "directional_accuracy": 45.714285714285715,
-      "mae_percent": 1.149134018799928,
-      "mean_probability_up": 0.45881951543892563,
-      "mean_real_return_percent": 0.210713732501479
-    },
-    {
-      "company": "GRND3",
-      "tests": 35,
-      "directional_accuracy": 45.714285714285715,
-      "mae_percent": 1.926963601242064,
-      "mean_probability_up": 0.46654017016030724,
-      "mean_real_return_percent": -0.22907080063855426
-    },
-    {
-      "company": "FLRY3",
-      "tests": 35,
-      "directional_accuracy": 45.714285714285715,
-      "mae_percent": 1.6790298883310262,
-      "mean_probability_up": 0.4615288836463007,
-      "mean_real_return_percent": 0.31352092006454757
+      "tests": 34,
+      "directional_accuracy": 70.58823529411765,
+      "mae_percent": 1.3487350266640863,
+      "mean_probability_up": 0.44618156563852784,
+      "mean_real_return_percent": -0.684788187896354
     },
     {
       "company": "CPFE3",
-      "tests": 35,
-      "directional_accuracy": 45.714285714285715,
-      "mae_percent": 1.3310730142062135,
-      "mean_probability_up": 0.4548685579764579,
-      "mean_real_return_percent": -0.04369510947444359
+      "tests": 34,
+      "directional_accuracy": 70.58823529411765,
+      "mae_percent": 1.0930474783881234,
+      "mean_probability_up": 0.4428334045232699,
+      "mean_real_return_percent": -0.11849282003390889
     },
     {
-      "company": "PETR4",
-      "tests": 35,
-      "directional_accuracy": 42.857142857142854,
-      "mae_percent": 1.675370084945686,
-      "mean_probability_up": 0.4339410232280399,
-      "mean_real_return_percent": -0.04654617288440521
+      "company": "ENEV3",
+      "tests": 34,
+      "directional_accuracy": 67.64705882352942,
+      "mae_percent": 1.293897771913951,
+      "mean_probability_up": 0.4668069149505264,
+      "mean_real_return_percent": -0.02612389475549793
     },
     {
-      "company": "EGIE3",
-      "tests": 35,
-      "directional_accuracy": 40.0,
-      "mae_percent": 1.4061871979394578,
-      "mean_probability_up": 0.4423977665053357,
-      "mean_real_return_percent": -0.06663904497700221
+      "company": "PRIO3",
+      "tests": 34,
+      "directional_accuracy": 67.64705882352942,
+      "mae_percent": 1.9745845962099375,
+      "mean_probability_up": 0.43879161162512315,
+      "mean_real_return_percent": 0.05451884289602171
+    },
+    {
+      "company": "WEGE3",
+      "tests": 34,
+      "directional_accuracy": 67.64705882352942,
+      "mae_percent": 1.091447638616028,
+      "mean_probability_up": 0.46440230137278016,
+      "mean_real_return_percent": -0.1939468953073476
+    },
+    {
+      "company": "BRAP4",
+      "tests": 34,
+      "directional_accuracy": 64.70588235294117,
+      "mae_percent": 1.3308670149130344,
+      "mean_probability_up": 0.4137231348670021,
+      "mean_real_return_percent": -0.6765165624248011
+    },
+    {
+      "company": "RAPT4",
+      "tests": 34,
+      "directional_accuracy": 64.70588235294117,
+      "mae_percent": 2.646268780972232,
+      "mean_probability_up": 0.449843101287864,
+      "mean_real_return_percent": 0.015440526835187504
+    },
+    {
+      "company": "AMER3",
+      "tests": 34,
+      "directional_accuracy": 64.70588235294117,
+      "mae_percent": 3.4480333212925287,
+      "mean_probability_up": 0.44547252144015204,
+      "mean_real_return_percent": -0.83756284923286
+    },
+    {
+      "company": "SIMH3",
+      "tests": 34,
+      "directional_accuracy": 64.70588235294117,
+      "mae_percent": 4.49613568517708,
+      "mean_probability_up": 0.4634067431941466,
+      "mean_real_return_percent": 0.11788370768938554
+    },
+    {
+      "company": "RDOR3",
+      "tests": 34,
+      "directional_accuracy": 64.70588235294117,
+      "mae_percent": 1.388221809567787,
+      "mean_probability_up": 0.45672938794717993,
+      "mean_real_return_percent": 0.29525052049885203
+    },
+    {
+      "company": "ASAI3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.771046286716487,
+      "mean_probability_up": 0.45028801680864,
+      "mean_real_return_percent": 0.5703438033788973
+    },
+    {
+      "company": "ECOR3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 3.5145159856860624,
+      "mean_probability_up": 0.4529040431196152,
+      "mean_real_return_percent": 0.9233931804481096
+    },
+    {
+      "company": "CSNA3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 4.082741440271182,
+      "mean_probability_up": 0.42175737167567384,
+      "mean_real_return_percent": -0.8715461040763504
+    },
+    {
+      "company": "BPAC11",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.2141860747697533,
+      "mean_probability_up": 0.45652631801642335,
+      "mean_real_return_percent": -0.09744479743385635
+    },
+    {
+      "company": "ANIM3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.9697791942880123,
+      "mean_probability_up": 0.4532657489914127,
+      "mean_real_return_percent": 0.5142296698620373
+    },
+    {
+      "company": "RAIL3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.6886462102568192,
+      "mean_probability_up": 0.46264066589318187,
+      "mean_real_return_percent": 0.2535575699733048
+    },
+    {
+      "company": "SMFT3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.211971126099454,
+      "mean_probability_up": 0.4478846394957118,
+      "mean_real_return_percent": 0.3357696216926217
+    },
+    {
+      "company": "MDIA3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.541194715843855,
+      "mean_probability_up": 0.4421144135840988,
+      "mean_real_return_percent": -0.25650908764956065
+    },
+    {
+      "company": "ORVR3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.6243641692778183,
+      "mean_probability_up": 0.4675752985403711,
+      "mean_real_return_percent": -0.12154801132693623
+    },
+    {
+      "company": "MOTV3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.7019573231154084,
+      "mean_probability_up": 0.46077191526608574,
+      "mean_real_return_percent": 0.15215936971374072
+    },
+    {
+      "company": "ENGI11",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.6186116609902714,
+      "mean_probability_up": 0.4542641713760317,
+      "mean_real_return_percent": 0.1421272061462263
+    },
+    {
+      "company": "EQTL3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.6671939244897527,
+      "mean_probability_up": 0.4567836522956096,
+      "mean_real_return_percent": 0.03102771288335382
+    },
+    {
+      "company": "SLCE3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.6715648390877567,
+      "mean_probability_up": 0.44818023504167215,
+      "mean_real_return_percent": 0.017786882448642957
+    },
+    {
+      "company": "YDUQ3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.8233709808627916,
+      "mean_probability_up": 0.4388012082947729,
+      "mean_real_return_percent": 0.3526123140920036
+    },
+    {
+      "company": "TAEE11",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 0.9637417907417136,
+      "mean_probability_up": 0.44627356791157163,
+      "mean_real_return_percent": -0.061641156122058935
+    },
+    {
+      "company": "RADL3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.387716137140406,
+      "mean_probability_up": 0.4504553865530578,
+      "mean_real_return_percent": 0.2839135489640204
+    },
+    {
+      "company": "SUZB3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.2902168076393752,
+      "mean_probability_up": 0.4614411738223297,
+      "mean_real_return_percent": -0.2476205854469315
+    },
+    {
+      "company": "TIMS3",
+      "tests": 34,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 1.4400391343211167,
+      "mean_probability_up": 0.46402166649317167,
+      "mean_real_return_percent": 0.25970629331682327
+    },
+    {
+      "company": "BOVA11",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.075414202192758,
+      "mean_probability_up": 0.45033431423801135,
+      "mean_real_return_percent": -0.05825215507335887
+    },
+    {
+      "company": "BRKM5",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 3.9890043043702055,
+      "mean_probability_up": 0.402663714435136,
+      "mean_real_return_percent": -1.6836529189455254
+    },
+    {
+      "company": "CXSE3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.2674503524890133,
+      "mean_probability_up": 0.4482474519971103,
+      "mean_real_return_percent": -0.2768432735628728
+    },
+    {
+      "company": "ABEV3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 0.8656837176475021,
+      "mean_probability_up": 0.4590922783812812,
+      "mean_real_return_percent": -0.02409857795615925
+    },
+    {
+      "company": "HYPE3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.8026956696613998,
+      "mean_probability_up": 0.46427854550640724,
+      "mean_real_return_percent": 0.007472743583712436
+    },
+    {
+      "company": "IGTI11",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.764581817174981,
+      "mean_probability_up": 0.4594793020390802,
+      "mean_real_return_percent": -0.12156708709682341
+    },
+    {
+      "company": "LOGG3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.843004718371536,
+      "mean_probability_up": 0.4522782460178562,
+      "mean_real_return_percent": -0.10241704146827296
+    },
+    {
+      "company": "MGLU3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 5.809230711441789,
+      "mean_probability_up": 0.47278838572452364,
+      "mean_real_return_percent": 1.3396569773233717
+    },
+    {
+      "company": "BHIA3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 3.766962567783592,
+      "mean_probability_up": 0.4451616685472722,
+      "mean_real_return_percent": -0.7717904895053941
+    },
+    {
+      "company": "SBSP3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.409896745166731,
+      "mean_probability_up": 0.4779678486999112,
+      "mean_real_return_percent": 0.09282802380135635
+    },
+    {
+      "company": "RANI3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.379702248607979,
+      "mean_probability_up": 0.4652275472955803,
+      "mean_real_return_percent": -0.5813898092892524
+    },
+    {
+      "company": "GOAU4",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.4388403414234006,
+      "mean_probability_up": 0.4538871696196441,
+      "mean_real_return_percent": 0.13929063001715683
+    },
+    {
+      "company": "HAPV3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 5.481851269531923,
+      "mean_probability_up": 0.44531465398618447,
+      "mean_real_return_percent": 0.4171388741609752
+    },
+    {
+      "company": "TOTS3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.9874966725460619,
+      "mean_probability_up": 0.45236107448354373,
+      "mean_real_return_percent": -0.14484656447616556
+    },
+    {
+      "company": "VULC3",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 2.0603924422797064,
+      "mean_probability_up": 0.4477580645632056,
+      "mean_real_return_percent": -1.0665917292796825
+    },
+    {
+      "company": "SMTO3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 2.1785357179833453,
+      "mean_probability_up": 0.4227016348494396,
+      "mean_real_return_percent": -0.4984568690923949
+    },
+    {
+      "company": "EZTC3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 2.947209667842673,
+      "mean_probability_up": 0.45921035123599235,
+      "mean_real_return_percent": -0.013157615216028025
+    },
+    {
+      "company": "GGBR4",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.372114772946445,
+      "mean_probability_up": 0.4581601966193767,
+      "mean_real_return_percent": 0.07213145504084532
+    },
+    {
+      "company": "VAMO3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 3.75669028444621,
+      "mean_probability_up": 0.453553972038092,
+      "mean_real_return_percent": 0.4943633337728087
+    },
+    {
+      "company": "IRBR3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.757511999693858,
+      "mean_probability_up": 0.4646863245731824,
+      "mean_real_return_percent": 0.04576179739817466
+    },
+    {
+      "company": "TTEN3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 2.1050134924281587,
+      "mean_probability_up": 0.4536884923540016,
+      "mean_real_return_percent": 0.21923817580700267
+    },
+    {
+      "company": "VALE3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.41581108112345,
+      "mean_probability_up": 0.4059424442210406,
+      "mean_real_return_percent": -0.5733650877276042
+    },
+    {
+      "company": "CVCB3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 3.706792736301923,
+      "mean_probability_up": 0.44867286132699785,
+      "mean_real_return_percent": -0.8845065253599994
+    },
+    {
+      "company": "CSAN3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 3.90916085641985,
+      "mean_probability_up": 0.46080336119442733,
+      "mean_real_return_percent": 0.5675131155480733
+    },
+    {
+      "company": "RENT3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 3.0485580282075806,
+      "mean_probability_up": 0.4403136972292797,
+      "mean_real_return_percent": -0.1431440988237887
+    },
+    {
+      "company": "VIVT3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.3003879366200524,
+      "mean_probability_up": 0.45467638249584885,
+      "mean_real_return_percent": 0.3384992335427828
+    },
+    {
+      "company": "SANB11",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 0.9198265775580091,
+      "mean_probability_up": 0.45407016784882837,
+      "mean_real_return_percent": 0.05077553044456046
+    },
+    {
+      "company": "USIM5",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 2.1392477508861565,
+      "mean_probability_up": 0.4426243343945195,
+      "mean_real_return_percent": -0.19336260762058016
+    },
+    {
+      "company": "LWSA3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 2.28206239294855,
+      "mean_probability_up": 0.44711699781522507,
+      "mean_real_return_percent": -0.29531295085869524
+    },
+    {
+      "company": "MULT3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.8559222389848722,
+      "mean_probability_up": 0.46010444368524284,
+      "mean_real_return_percent": 0.06636568885181046
+    },
+    {
+      "company": "LJQQ3",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 5.377441717703262,
+      "mean_probability_up": 0.44736838690487146,
+      "mean_real_return_percent": 0.03410234639944895
+    },
+    {
+      "company": "BBSE3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 1.2184365664786199,
+      "mean_probability_up": 0.4324955154195002,
+      "mean_real_return_percent": -0.06909050079428684
+    },
+    {
+      "company": "BMOB3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 2.0007024664288044,
+      "mean_probability_up": 0.4497077048467159,
+      "mean_real_return_percent": 0.15892324007338404
+    },
+    {
+      "company": "BMGB4",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 1.4862173666104197,
+      "mean_probability_up": 0.435301029660255,
+      "mean_real_return_percent": -0.1114745672739572
+    },
+    {
+      "company": "CBAV3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 0.29432558658360003,
+      "mean_probability_up": 0.4474515375063069,
+      "mean_real_return_percent": 0.05199764483125346
+    },
+    {
+      "company": "BBDC4",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 1.9773568999954187,
+      "mean_probability_up": 0.4452426830879154,
+      "mean_real_return_percent": -0.024770953929304278
+    },
+    {
+      "company": "VBBR3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 2.1561942458482117,
+      "mean_probability_up": 0.44089656921766135,
+      "mean_real_return_percent": 0.4752088787951662
+    },
+    {
+      "company": "PCAR3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 4.612234509256695,
+      "mean_probability_up": 0.4401409317083657,
+      "mean_real_return_percent": 1.7295522714231748
+    },
+    {
+      "company": "VIVA3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 2.47012087630997,
+      "mean_probability_up": 0.45362565118361997,
+      "mean_real_return_percent": -0.6888334646616276
+    },
+    {
+      "company": "RECV3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 2.0113724277240514,
+      "mean_probability_up": 0.4408121224108159,
+      "mean_real_return_percent": -0.011012776361613711
+    },
+    {
+      "company": "UGPA3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 1.8616527965235106,
+      "mean_probability_up": 0.42802101195149905,
+      "mean_real_return_percent": 0.3844762561320087
+    },
+    {
+      "company": "MRVE3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 4.266229601079554,
+      "mean_probability_up": 0.45531823234273106,
+      "mean_real_return_percent": 0.2045576532485095
+    },
+    {
+      "company": "GRND3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 1.8176230925445935,
+      "mean_probability_up": 0.4617040233373899,
+      "mean_real_return_percent": -0.22068626372810507
+    },
+    {
+      "company": "FLRY3",
+      "tests": 34,
+      "directional_accuracy": 52.94117647058824,
+      "mae_percent": 1.7247061088812072,
+      "mean_probability_up": 0.45889639465992776,
+      "mean_real_return_percent": 0.190785043890785
+    },
+    {
+      "company": "ALPA4",
+      "tests": 34,
+      "directional_accuracy": 50.0,
+      "mae_percent": 2.288025692769727,
+      "mean_probability_up": 0.44598244369421347,
+      "mean_real_return_percent": -0.9930243134568757
+    },
+    {
+      "company": "B3SA3",
+      "tests": 34,
+      "directional_accuracy": 50.0,
+      "mae_percent": 2.3097117108485694,
+      "mean_probability_up": 0.45217161804775796,
+      "mean_real_return_percent": 0.15227398136888864
+    },
+    {
+      "company": "CYRE3",
+      "tests": 34,
+      "directional_accuracy": 50.0,
+      "mae_percent": 3.034941006986795,
+      "mean_probability_up": 0.4459073666096349,
+      "mean_real_return_percent": 0.20941129043057422
+    },
+    {
+      "company": "AURE3",
+      "tests": 34,
+      "directional_accuracy": 50.0,
+      "mae_percent": 2.020006479122049,
+      "mean_probability_up": 0.4468447925926065,
+      "mean_real_return_percent": 0.03360952644400418
+    },
+    {
+      "company": "INTB3",
+      "tests": 34,
+      "directional_accuracy": 50.0,
+      "mae_percent": 2.4042489404824137,
+      "mean_probability_up": 0.4563616444762494,
+      "mean_real_return_percent": 0.2315487422784652
+    },
+    {
+      "company": "GMAT3",
+      "tests": 34,
+      "directional_accuracy": 50.0,
+      "mae_percent": 2.6752300987294455,
+      "mean_probability_up": 0.44521535127401135,
+      "mean_real_return_percent": 0.37567464890915714
+    },
+    {
+      "company": "ALOS3",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 1.7332595209388528,
+      "mean_probability_up": 0.45685895802124343,
+      "mean_real_return_percent": 0.11428725204407729
     },
     {
       "company": "BEEF3",
-      "tests": 35,
-      "directional_accuracy": 40.0,
-      "mae_percent": 2.5414490485599086,
-      "mean_probability_up": 0.450297507050332,
-      "mean_real_return_percent": 1.1197283835988985
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 2.6673492770021787,
+      "mean_probability_up": 0.45140224783294425,
+      "mean_real_return_percent": 0.9160151373794383
+    },
+    {
+      "company": "POMO4",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 2.241403417836311,
+      "mean_probability_up": 0.4390954177547327,
+      "mean_real_return_percent": -0.5673407412379058
+    },
+    {
+      "company": "MOVI3",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 4.90729929122885,
+      "mean_probability_up": 0.4407950947238111,
+      "mean_real_return_percent": 0.08581681098527114
+    },
+    {
+      "company": "CSMG3",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 2.011798738338909,
+      "mean_probability_up": 0.4559277209053936,
+      "mean_real_return_percent": 0.30017708464443704
+    },
+    {
+      "company": "CURY3",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 2.8768864817317135,
+      "mean_probability_up": 0.4316231412199746,
+      "mean_real_return_percent": 0.021050513753028275
+    },
+    {
+      "company": "CEAB3",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 3.857129401764577,
+      "mean_probability_up": 0.446347527204585,
+      "mean_real_return_percent": -0.3725677495029095
+    },
+    {
+      "company": "CMIN3",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 2.191168163946799,
+      "mean_probability_up": 0.43709723915149523,
+      "mean_real_return_percent": -0.20789510181751236
+    },
+    {
+      "company": "LEVE3",
+      "tests": 34,
+      "directional_accuracy": 47.05882352941176,
+      "mae_percent": 1.5816032428565618,
+      "mean_probability_up": 0.44124078083648466,
+      "mean_real_return_percent": 0.1336795043737391
+    },
+    {
+      "company": "CMIG4",
+      "tests": 34,
+      "directional_accuracy": 44.11764705882353,
+      "mae_percent": 1.2158851995166808,
+      "mean_probability_up": 0.44623559718527855,
+      "mean_real_return_percent": 0.1319879543884641
+    },
+    {
+      "company": "LREN3",
+      "tests": 34,
+      "directional_accuracy": 44.11764705882353,
+      "mae_percent": 2.5358997732272965,
+      "mean_probability_up": 0.45223759136868585,
+      "mean_real_return_percent": -0.45643885163455594
+    },
+    {
+      "company": "DIRR3",
+      "tests": 34,
+      "directional_accuracy": 44.11764705882353,
+      "mae_percent": 2.615520503429104,
+      "mean_probability_up": 0.4366274110206112,
+      "mean_real_return_percent": 0.0016707463869878184
+    },
+    {
+      "company": "ITUB4",
+      "tests": 34,
+      "directional_accuracy": 44.11764705882353,
+      "mae_percent": 1.4617698141473758,
+      "mean_probability_up": 0.45427388902564736,
+      "mean_real_return_percent": -0.1464899470212072
+    },
+    {
+      "company": "PETR3",
+      "tests": 34,
+      "directional_accuracy": 44.11764705882353,
+      "mae_percent": 1.6957869491145785,
+      "mean_probability_up": 0.4338850027156148,
+      "mean_real_return_percent": -0.062145881166080025
+    },
+    {
+      "company": "PETR4",
+      "tests": 34,
+      "directional_accuracy": 41.17647058823529,
+      "mae_percent": 1.6571615434420275,
+      "mean_probability_up": 0.43283912995621615,
+      "mean_real_return_percent": -0.040773356579822034
     },
     {
       "company": "KEPL3",
-      "tests": 35,
-      "directional_accuracy": 40.0,
-      "mae_percent": 2.7955678904551737,
-      "mean_probability_up": 0.45975053893102924,
-      "mean_real_return_percent": 0.2646590600777071
+      "tests": 34,
+      "directional_accuracy": 41.17647058823529,
+      "mae_percent": 2.9266730103646124,
+      "mean_probability_up": 0.45147963740378944,
+      "mean_real_return_percent": 0.3160807434704626
     },
     {
       "company": "TEND3",
-      "tests": 35,
-      "directional_accuracy": 40.0,
-      "mae_percent": 4.35266808266326,
-      "mean_probability_up": 0.42054310414877777,
-      "mean_real_return_percent": -0.005460811644413331
+      "tests": 34,
+      "directional_accuracy": 41.17647058823529,
+      "mae_percent": 4.289456242543613,
+      "mean_probability_up": 0.41125502226211785,
+      "mean_real_return_percent": 0.006546511080905054
+    },
+    {
+      "company": "EGIE3",
+      "tests": 34,
+      "directional_accuracy": 38.23529411764706,
+      "mae_percent": 1.4039582151269396,
+      "mean_probability_up": 0.43734138690340907,
+      "mean_real_return_percent": -0.1270544508957991
     }
   ],
   "sector_metrics": [
     {
-      "sector": "ETF",
-      "tests": 35,
-      "directional_accuracy": 62.857142857142854,
-      "mae_percent": 1.0304241411928974,
-      "mean_probability_up": 0.45787073381119736,
-      "mean_real_return_percent": 0.007811218606422913
-    },
-    {
-      "sector": "Comercio",
-      "tests": 385,
-      "directional_accuracy": 60.77922077922078,
-      "mae_percent": 3.340781975325899,
-      "mean_probability_up": 0.45626529738778815,
-      "mean_real_return_percent": 0.07070394497558746
-    },
-    {
-      "sector": "Tecnologia",
-      "tests": 140,
-      "directional_accuracy": 60.71428571428571,
-      "mae_percent": 1.9684036103170928,
-      "mean_probability_up": 0.4628115066880158,
-      "mean_real_return_percent": 0.06342541152600602
-    },
-    {
-      "sector": "Infraestrutura",
-      "tests": 70,
-      "directional_accuracy": 60.0,
-      "mae_percent": 2.4159408323581055,
-      "mean_probability_up": 0.46437067091816603,
-      "mean_real_return_percent": 0.58328027049884
-    },
-    {
       "sector": "Educacao",
-      "tests": 105,
-      "directional_accuracy": 60.0,
-      "mae_percent": 2.9930072948247037,
-      "mean_probability_up": 0.4545303558129047,
-      "mean_real_return_percent": 0.49387713782725184
-    },
-    {
-      "sector": "Turismo",
-      "tests": 35,
-      "directional_accuracy": 60.0,
-      "mae_percent": 3.5715749055912966,
-      "mean_probability_up": 0.4750644960518457,
-      "mean_real_return_percent": -0.7571939889369707
-    },
-    {
-      "sector": "Transporte",
-      "tests": 70,
-      "directional_accuracy": 58.57142857142858,
-      "mae_percent": 3.875114434879368,
-      "mean_probability_up": 0.45309666135588744,
-      "mean_real_return_percent": -0.0023766401952126995
-    },
-    {
-      "sector": "Financeiro",
-      "tests": 350,
-      "directional_accuracy": 58.285714285714285,
-      "mae_percent": 1.7207212802133405,
-      "mean_probability_up": 0.4532448725959925,
-      "mean_real_return_percent": -0.027436514102066486
-    },
-    {
-      "sector": "Industria",
-      "tests": 385,
-      "directional_accuracy": 58.18181818181818,
-      "mae_percent": 2.1348416699822894,
-      "mean_probability_up": 0.4574444200696051,
-      "mean_real_return_percent": -0.24315405395324685
-    },
-    {
-      "sector": "Bebidas",
-      "tests": 35,
-      "directional_accuracy": 57.14285714285714,
-      "mae_percent": 0.9192496886345585,
-      "mean_probability_up": 0.47321787053301656,
-      "mean_real_return_percent": 0.0005840841626086098
-    },
-    {
-      "sector": "Agro",
-      "tests": 140,
-      "directional_accuracy": 56.42857142857143,
-      "mae_percent": 2.041554535693864,
-      "mean_probability_up": 0.450959723216103,
-      "mean_real_return_percent": 0.06060641133189445
-    },
-    {
-      "sector": "Mineracao",
-      "tests": 105,
-      "directional_accuracy": 56.19047619047619,
-      "mae_percent": 1.70452504551832,
-      "mean_probability_up": 0.4250971313608941,
-      "mean_real_return_percent": -0.356605417394051
-    },
-    {
-      "sector": "Imobiliario",
-      "tests": 140,
-      "directional_accuracy": 55.714285714285715,
-      "mae_percent": 1.7378549091814248,
-      "mean_probability_up": 0.46003124512949267,
-      "mean_real_return_percent": 0.06811220669726328
-    },
-    {
-      "sector": "Saude",
-      "tests": 210,
-      "directional_accuracy": 55.714285714285715,
-      "mae_percent": 2.4090973983938215,
-      "mean_probability_up": 0.46319720593313346,
-      "mean_real_return_percent": 0.328847173606253
-    },
-    {
-      "sector": "Logistica",
-      "tests": 105,
-      "directional_accuracy": 54.285714285714285,
-      "mae_percent": 3.3708509393117265,
-      "mean_probability_up": 0.47408834440235637,
-      "mean_real_return_percent": 0.2578374516315891
-    },
-    {
-      "sector": "Energia",
-      "tests": 525,
-      "directional_accuracy": 52.761904761904766,
-      "mae_percent": 1.715350981095573,
-      "mean_probability_up": 0.45170679010819864,
-      "mean_real_return_percent": 0.12347831408403792
-    },
-    {
-      "sector": "Consumo",
-      "tests": 105,
-      "directional_accuracy": 52.38095238095239,
-      "mae_percent": 2.013160415803651,
-      "mean_probability_up": 0.4565193931722873,
-      "mean_real_return_percent": -0.2549349929440776
+      "tests": 102,
+      "directional_accuracy": 67.64705882352942,
+      "mae_percent": 2.785979460104785,
+      "mean_probability_up": 0.44641266395192986,
+      "mean_real_return_percent": 0.41501166909285964
     },
     {
       "sector": "Papel e Celulose",
-      "tests": 105,
-      "directional_accuracy": 52.38095238095239,
-      "mae_percent": 1.4311918785357804,
-      "mean_probability_up": 0.4675498176465472,
-      "mean_real_return_percent": -0.4367066773665174
+      "tests": 102,
+      "directional_accuracy": 63.725490196078425,
+      "mae_percent": 1.33955136097048,
+      "mean_probability_up": 0.457616762252146,
+      "mean_real_return_percent": -0.5045995275441792
+    },
+    {
+      "sector": "Infraestrutura",
+      "tests": 68,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.608236654400735,
+      "mean_probability_up": 0.45683797919285046,
+      "mean_real_return_percent": 0.5377762750809252
+    },
+    {
+      "sector": "Saude",
+      "tests": 204,
+      "directional_accuracy": 61.76470588235294,
+      "mae_percent": 2.5474006059827228,
+      "mean_probability_up": 0.4582137651324749,
+      "mean_real_return_percent": 0.2568821747015663
+    },
+    {
+      "sector": "Logistica",
+      "tests": 102,
+      "directional_accuracy": 60.78431372549019,
+      "mae_percent": 3.3138240599600364,
+      "mean_probability_up": 0.4598671270418068,
+      "mean_real_return_percent": 0.28860153714516634
+    },
+    {
+      "sector": "Bebidas",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 0.8656837176475021,
+      "mean_probability_up": 0.4590922783812812,
+      "mean_real_return_percent": -0.02409857795615925
+    },
+    {
+      "sector": "Industria",
+      "tests": 374,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 2.093798233322796,
+      "mean_probability_up": 0.44419389858880554,
+      "mean_real_return_percent": -0.312646345021249
     },
     {
       "sector": "Telecom",
-      "tests": 70,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 1.4169279841961322,
-      "mean_probability_up": 0.45481730273416354,
-      "mean_real_return_percent": 0.3486788973584474
+      "tests": 68,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.3702135354705847,
+      "mean_probability_up": 0.4593490244945103,
+      "mean_real_return_percent": 0.29910276342980296
     },
     {
-      "sector": "Construcao",
-      "tests": 210,
-      "directional_accuracy": 51.42857142857142,
-      "mae_percent": 3.1163434265684793,
-      "mean_probability_up": 0.4491673766450324,
-      "mean_real_return_percent": 0.11196203861056686
+      "sector": "ETF",
+      "tests": 34,
+      "directional_accuracy": 58.82352941176471,
+      "mae_percent": 1.075414202192758,
+      "mean_probability_up": 0.45033431423801135,
+      "mean_real_return_percent": -0.05825215507335887
+    },
+    {
+      "sector": "Consumo",
+      "tests": 102,
+      "directional_accuracy": 57.84313725490197,
+      "mae_percent": 2.029995553641251,
+      "mean_probability_up": 0.45244890913210245,
+      "mean_real_return_percent": -0.3171694571050553
     },
     {
       "sector": "Saneamento",
-      "tests": 105,
-      "directional_accuracy": 49.523809523809526,
-      "mae_percent": 1.686143315208882,
-      "mean_probability_up": 0.4664820922646457,
-      "mean_real_return_percent": 0.17912539349314685
+      "tests": 102,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.682019884261153,
+      "mean_probability_up": 0.4671569560485586,
+      "mean_real_return_percent": 0.09048569903961907
+    },
+    {
+      "sector": "Turismo",
+      "tests": 34,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 3.706792736301923,
+      "mean_probability_up": 0.44867286132699785,
+      "mean_real_return_percent": -0.8845065253599994
+    },
+    {
+      "sector": "Financeiro",
+      "tests": 340,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.6856210922134347,
+      "mean_probability_up": 0.4478817008912761,
+      "mean_real_return_percent": -0.08231962038859751
+    },
+    {
+      "sector": "Mineracao",
+      "tests": 102,
+      "directional_accuracy": 55.88235294117647,
+      "mae_percent": 1.6459487533277612,
+      "mean_probability_up": 0.4189209394131793,
+      "mean_real_return_percent": -0.48592558398997254
+    },
+    {
+      "sector": "Imobiliario",
+      "tests": 136,
+      "directional_accuracy": 55.14705882352941,
+      "mae_percent": 1.7991920738675606,
+      "mean_probability_up": 0.4571802374408557,
+      "mean_real_return_percent": -0.010832796917302163
+    },
+    {
+      "sector": "Energia",
+      "tests": 510,
+      "directional_accuracy": 54.90196078431373,
+      "mae_percent": 1.7694837290381098,
+      "mean_probability_up": 0.44489548645397736,
+      "mean_real_return_percent": 0.09154834382123583
+    },
+    {
+      "sector": "Tecnologia",
+      "tests": 136,
+      "directional_accuracy": 54.41176470588235,
+      "mae_percent": 2.1686276181014574,
+      "mean_probability_up": 0.4513868554054335,
+      "mean_real_return_percent": -0.012421883245752881
     },
     {
       "sector": "Alimentos",
-      "tests": 70,
-      "directional_accuracy": 47.14285714285714,
-      "mae_percent": 2.0908450599379744,
-      "mean_probability_up": 0.4498004092002726,
-      "mean_real_return_percent": 0.4335952934983854
+      "tests": 68,
+      "directional_accuracy": 54.41176470588235,
+      "mae_percent": 2.1042719964230168,
+      "mean_probability_up": 0.4467583307085215,
+      "mean_real_return_percent": 0.3297530248649388
+    },
+    {
+      "sector": "Comercio",
+      "tests": 374,
+      "directional_accuracy": 54.278074866310156,
+      "mae_percent": 3.601032268817761,
+      "mean_probability_up": 0.4495116796235401,
+      "mean_real_return_percent": -0.006444333687288443
+    },
+    {
+      "sector": "Agro",
+      "tests": 136,
+      "directional_accuracy": 53.67647058823529,
+      "mae_percent": 2.2204467649659683,
+      "mean_probability_up": 0.4440124999122257,
+      "mean_real_return_percent": 0.013662233158428334
+    },
+    {
+      "sector": "Transporte",
+      "tests": 68,
+      "directional_accuracy": 51.470588235294116,
+      "mae_percent": 3.9779286597182155,
+      "mean_probability_up": 0.4405543959765454,
+      "mean_real_return_percent": -0.028663643919258776
+    },
+    {
+      "sector": "Construcao",
+      "tests": 204,
+      "directional_accuracy": 48.529411764705884,
+      "mae_percent": 3.3383739172689086,
+      "mean_probability_up": 0.439990254115177,
+      "mean_real_return_percent": 0.07167984994732948
     }
   ],
   "signal_policy": {
@@ -1026,84 +1026,84 @@
     },
     "global": {
       "buy": {
-        "threshold": 0.65,
-        "precision": 62.297734627831716,
-        "signals": 618,
-        "edge_percent": 12.297734627831716
+        "threshold": 0.56,
+        "precision": 49.38608458390178,
+        "signals": 733,
+        "edge_percent": -0.613915416098223
       },
       "sell": {
-        "threshold": 0.4,
-        "precision": 62.324159021406736,
-        "signals": 1635,
-        "edge_percent": 12.324159021406736
+        "threshold": 0.42,
+        "precision": 59.14249684741488,
+        "signals": 1586,
+        "edge_percent": 9.142496847414883
       }
     },
     "per_company": {
       "ABEV3": {
         "buy": {
-          "threshold": 0.56,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
+          "threshold": 0.58,
+          "precision": 75.0,
+          "signals": 4,
+          "edge_percent": 25.0
         },
         "sell": {
-          "threshold": 0.38,
-          "precision": 58.333333333333336,
-          "signals": 12,
-          "edge_percent": 8.333333333333336
+          "threshold": 0.42,
+          "precision": 63.63636363636363,
+          "signals": 11,
+          "edge_percent": 13.636363636363633
         }
       },
       "ALOS3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 85.71428571428571,
-          "signals": 7,
-          "edge_percent": 35.71428571428571
+          "threshold": 0.56,
+          "precision": 44.44444444444444,
+          "signals": 9,
+          "edge_percent": -5.555555555555557
         },
         "sell": {
           "threshold": 0.42,
-          "precision": 61.111111111111114,
-          "signals": 18,
-          "edge_percent": 11.111111111111114
+          "precision": 50.0,
+          "signals": 16,
+          "edge_percent": 0.0
         }
       },
       "ALPA4": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 57.14285714285714,
+          "threshold": 0.56,
+          "precision": 28.57142857142857,
           "signals": 7,
-          "edge_percent": 7.142857142857139
+          "edge_percent": -21.42857142857143
         },
         "sell": {
-          "threshold": 0.4,
-          "precision": 66.66666666666666,
+          "threshold": 0.42,
+          "precision": 60.0,
           "signals": 15,
-          "edge_percent": 16.666666666666657
+          "edge_percent": 10.0
         }
       },
       "AMER3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 87.5,
-          "signals": 8,
-          "edge_percent": 37.5
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
         },
         "sell": {
           "threshold": 0.4,
-          "precision": 93.33333333333333,
-          "signals": 15,
-          "edge_percent": 43.33333333333333
+          "precision": 78.57142857142857,
+          "signals": 14,
+          "edge_percent": 28.57142857142857
         }
       },
       "ANIM3": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 83.33333333333334,
-          "signals": 6,
-          "edge_percent": 33.33333333333334
+          "threshold": 0.56,
+          "precision": 55.55555555555556,
+          "signals": 9,
+          "edge_percent": 5.555555555555557
         },
         "sell": {
-          "threshold": 0.4,
+          "threshold": 0.42,
           "precision": 73.33333333333333,
           "signals": 15,
           "edge_percent": 23.33333333333333
@@ -1111,24 +1111,10 @@
       },
       "ASAI3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 87.5,
-          "signals": 8,
-          "edge_percent": 37.5
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 66.66666666666666,
-          "signals": 15,
-          "edge_percent": 16.666666666666657
-        }
-      },
-      "AURE3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 87.5,
-          "signals": 8,
-          "edge_percent": 37.5
+          "threshold": 0.56,
+          "precision": 70.0,
+          "signals": 10,
+          "edge_percent": 20.0
         },
         "sell": {
           "threshold": 0.42,
@@ -1137,96 +1123,166 @@
           "edge_percent": 5.555555555555557
         }
       },
-      "B3SA3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 70.58823529411765,
-          "signals": 17,
-          "edge_percent": 20.588235294117652
-        }
-      },
-      "BBAS3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 42.857142857142854,
-          "signals": 7,
-          "edge_percent": -7.142857142857146
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 82.35294117647058,
-          "signals": 17,
-          "edge_percent": 32.35294117647058
-        }
-      },
-      "BBDC4": {
+      "AURE3": {
         "buy": {
           "threshold": 0.56,
-          "precision": 50.0,
-          "signals": 12,
-          "edge_percent": 0.0
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 80.0,
-          "signals": 20,
-          "edge_percent": 30.0
-        }
-      },
-      "BBSE3": {
-        "buy": {
-          "threshold": 0.58,
           "precision": 55.55555555555556,
           "signals": 9,
           "edge_percent": 5.555555555555557
         },
         "sell": {
-          "threshold": 0.4,
-          "precision": 61.111111111111114,
-          "signals": 18,
-          "edge_percent": 11.111111111111114
+          "threshold": 0.42,
+          "precision": 47.05882352941176,
+          "signals": 17,
+          "edge_percent": -2.941176470588239
         }
       },
-      "BEEF3": {
+      "B3SA3": {
         "buy": {
           "threshold": 0.56,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 33.33333333333333,
-          "signals": 12,
-          "edge_percent": -16.66666666666667
-        }
-      },
-      "BHIA3": {
-        "buy": {
-          "threshold": 0.6,
           "precision": 50.0,
           "signals": 8,
           "edge_percent": 0.0
         },
         "sell": {
+          "threshold": 0.4,
+          "precision": 57.14285714285714,
+          "signals": 14,
+          "edge_percent": 7.142857142857139
+        }
+      },
+      "BBAS3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 71.42857142857143,
+          "signals": 7,
+          "edge_percent": 21.42857142857143
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 76.92307692307693,
+          "signals": 13,
+          "edge_percent": 26.923076923076934
+        }
+      },
+      "BBDC4": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 22.22222222222222,
+          "signals": 9,
+          "edge_percent": -27.77777777777778
+        },
+        "sell": {
           "threshold": 0.35,
-          "precision": 86.66666666666667,
-          "signals": 15,
-          "edge_percent": 36.66666666666667
+          "precision": 75.0,
+          "signals": 12,
+          "edge_percent": 25.0
+        }
+      },
+      "BBSE3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 4,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.35,
+          "precision": 80.0,
+          "signals": 10,
+          "edge_percent": 30.0
+        }
+      },
+      "BEEF3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 66.66666666666666,
+          "signals": 6,
+          "edge_percent": 16.666666666666657
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 35.294117647058826,
+          "signals": 17,
+          "edge_percent": -14.705882352941174
+        }
+      },
+      "BHIA3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 20.0,
+          "signals": 5,
+          "edge_percent": -30.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 72.22222222222221,
+          "signals": 18,
+          "edge_percent": 22.222222222222214
         }
       },
       "BMGB4": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
+          "threshold": 0.6,
+          "precision": 50.0,
+          "signals": 4,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 84.61538461538461,
+          "signals": 13,
+          "edge_percent": 34.61538461538461
+        }
+      },
+      "BMOB3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 50.0,
+          "signals": 18,
+          "edge_percent": 0.0
+        }
+      },
+      "BOVA11": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 8,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 75.0,
+          "signals": 16,
+          "edge_percent": 25.0
+        }
+      },
+      "BPAC11": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 50.0,
+          "signals": 8,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 78.57142857142857,
+          "signals": 14,
+          "edge_percent": 28.57142857142857
+        }
+      },
+      "BRAP4": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 3,
+          "edge_percent": -16.66666666666667
         },
         "sell": {
           "threshold": 0.44,
@@ -1235,54 +1291,12 @@
           "edge_percent": 26.19047619047619
         }
       },
-      "BMOB3": {
+      "BRKM5": {
         "buy": {
-          "threshold": 0.58,
-          "precision": 63.63636363636363,
-          "signals": 11,
-          "edge_percent": 13.636363636363633
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 52.94117647058824,
-          "signals": 17,
-          "edge_percent": 2.941176470588239
-        }
-      },
-      "BOVA11": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 80.0,
-          "signals": 5,
-          "edge_percent": 30.0
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 73.68421052631578,
-          "signals": 19,
-          "edge_percent": 23.68421052631578
-        }
-      },
-      "BPAC11": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 66.66666666666666,
-          "signals": 6,
-          "edge_percent": 16.666666666666657
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 66.66666666666666,
-          "signals": 12,
-          "edge_percent": 16.666666666666657
-        }
-      },
-      "BRAP4": {
-        "buy": {
-          "threshold": 0.58,
-          "precision": 25.0,
-          "signals": 4,
-          "edge_percent": -25.0
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 3,
+          "edge_percent": -16.66666666666667
         },
         "sell": {
           "threshold": 0.35,
@@ -1291,54 +1305,236 @@
           "edge_percent": 35.71428571428571
         }
       },
-      "BRKM5": {
-        "buy": {
-          "threshold": 0.58,
-          "precision": 0.0,
-          "signals": 4,
-          "edge_percent": -50.0
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 69.56521739130434,
-          "signals": 23,
-          "edge_percent": 19.565217391304344
-        }
-      },
       "CBAV3": {
         "buy": {
-          "threshold": 0.58,
-          "precision": 62.5,
-          "signals": 8,
-          "edge_percent": 12.5
+          "threshold": 0.56,
+          "precision": 60.0,
+          "signals": 5,
+          "edge_percent": 10.0
         },
         "sell": {
           "threshold": 0.35,
-          "precision": 54.54545454545454,
-          "signals": 11,
-          "edge_percent": 4.54545454545454
+          "precision": 71.42857142857143,
+          "signals": 7,
+          "edge_percent": 21.42857142857143
         }
       },
       "CEAB3": {
         "buy": {
-          "threshold": 0.62,
+          "threshold": 0.58,
+          "precision": 40.0,
+          "signals": 5,
+          "edge_percent": -10.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 50.0,
+          "signals": 18,
+          "edge_percent": 0.0
+        }
+      },
+      "CMIG4": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 75.0,
+          "signals": 4,
+          "edge_percent": 25.0
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 40.0,
+          "signals": 15,
+          "edge_percent": -10.0
+        }
+      },
+      "CMIN3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 20.0,
+          "signals": 5,
+          "edge_percent": -30.0
+        },
+        "sell": {
+          "threshold": 0.35,
+          "precision": 83.33333333333334,
+          "signals": 6,
+          "edge_percent": 33.33333333333334
+        }
+      },
+      "COGN3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 71.42857142857143,
+          "signals": 7,
+          "edge_percent": 21.42857142857143
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 87.5,
+          "signals": 16,
+          "edge_percent": 37.5
+        }
+      },
+      "CPFE3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 83.33333333333334,
+          "signals": 6,
+          "edge_percent": 33.33333333333334
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 68.42105263157895,
+          "signals": 19,
+          "edge_percent": 18.421052631578945
+        }
+      },
+      "CSAN3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 60.0,
+          "signals": 10,
+          "edge_percent": 10.0
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 64.28571428571429,
+          "signals": 14,
+          "edge_percent": 14.285714285714292
+        }
+      },
+      "CSMG3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 66.66666666666666,
+          "signals": 9,
+          "edge_percent": 16.666666666666657
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 37.5,
+          "signals": 16,
+          "edge_percent": -12.5
+        }
+      },
+      "CSNA3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 6,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 84.61538461538461,
+          "signals": 13,
+          "edge_percent": 34.61538461538461
+        }
+      },
+      "CURY3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 16.666666666666664,
+          "signals": 6,
+          "edge_percent": -33.333333333333336
+        },
+        "sell": {
+          "threshold": 0.35,
+          "precision": 57.14285714285714,
+          "signals": 14,
+          "edge_percent": 7.142857142857139
+        }
+      },
+      "CVCB3": {
+        "buy": {
+          "threshold": 0.6,
+          "precision": 20.0,
+          "signals": 5,
+          "edge_percent": -30.0
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 81.25,
+          "signals": 16,
+          "edge_percent": 31.25
+        }
+      },
+      "CXSE3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 6,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.35,
+          "precision": 100.0,
+          "signals": 6,
+          "edge_percent": 50.0
+        }
+      },
+      "CYRE3": {
+        "buy": {
+          "threshold": 0.56,
           "precision": 57.14285714285714,
           "signals": 7,
           "edge_percent": 7.142857142857139
         },
         "sell": {
-          "threshold": 0.4,
-          "precision": 61.111111111111114,
-          "signals": 18,
-          "edge_percent": 11.111111111111114
+          "threshold": 0.44,
+          "precision": 52.63157894736842,
+          "signals": 19,
+          "edge_percent": 2.6315789473684177
         }
       },
-      "CMIG4": {
+      "DIRR3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 85.71428571428571,
+          "threshold": 0.56,
+          "precision": 42.857142857142854,
           "signals": 7,
-          "edge_percent": 35.71428571428571
+          "edge_percent": -7.142857142857146
+        },
+        "sell": {
+          "threshold": 0.35,
+          "precision": 58.333333333333336,
+          "signals": 12,
+          "edge_percent": 8.333333333333336
+        }
+      },
+      "DXCO3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 70.0,
+          "signals": 10,
+          "edge_percent": 20.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 75.0,
+          "signals": 16,
+          "edge_percent": 25.0
+        }
+      },
+      "ECOR3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 80.0,
+          "signals": 10,
+          "edge_percent": 30.0
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 64.28571428571429,
+          "signals": 14,
+          "edge_percent": 14.285714285714292
+        }
+      },
+      "EGIE3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 66.66666666666666,
+          "signals": 6,
+          "edge_percent": 16.666666666666657
         },
         "sell": {
           "threshold": 0.4,
@@ -1347,239 +1543,43 @@
           "edge_percent": -6.25
         }
       },
-      "CMIN3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 55.55555555555556,
-          "signals": 9,
-          "edge_percent": 5.555555555555557
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 90.0,
-          "signals": 10,
-          "edge_percent": 40.0
-        }
-      },
-      "COGN3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 62.5,
-          "signals": 8,
-          "edge_percent": 12.5
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 84.61538461538461,
-          "signals": 13,
-          "edge_percent": 34.61538461538461
-        }
-      },
-      "CPFE3": {
-        "buy": {
-          "threshold": 0.58,
-          "precision": 55.55555555555556,
-          "signals": 9,
-          "edge_percent": 5.555555555555557
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 50.0,
-          "signals": 16,
-          "edge_percent": 0.0
-        }
-      },
-      "CSAN3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 54.54545454545454,
-          "signals": 11,
-          "edge_percent": 4.54545454545454
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 71.42857142857143,
-          "signals": 14,
-          "edge_percent": 21.42857142857143
-        }
-      },
-      "CSMG3": {
-        "buy": {
-          "threshold": 0.58,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 42.857142857142854,
-          "signals": 14,
-          "edge_percent": -7.142857142857146
-        }
-      },
-      "CSNA3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 72.22222222222221,
-          "signals": 18,
-          "edge_percent": 22.222222222222214
-        }
-      },
-      "CURY3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 57.14285714285714,
-          "signals": 7,
-          "edge_percent": 7.142857142857139
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 60.0,
-          "signals": 20,
-          "edge_percent": 10.0
-        }
-      },
-      "CVCB3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 44.44444444444444,
-          "signals": 9,
-          "edge_percent": -5.555555555555557
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 77.77777777777779,
-          "signals": 18,
-          "edge_percent": 27.777777777777786
-        }
-      },
-      "CXSE3": {
-        "buy": {
-          "threshold": 0.58,
-          "precision": 37.5,
-          "signals": 8,
-          "edge_percent": -12.5
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 58.82352941176471,
-          "signals": 17,
-          "edge_percent": 8.82352941176471
-        }
-      },
-      "CYRE3": {
-        "buy": {
-          "threshold": 0.58,
-          "precision": 60.0,
-          "signals": 10,
-          "edge_percent": 10.0
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 58.82352941176471,
-          "signals": 17,
-          "edge_percent": 8.82352941176471
-        }
-      },
-      "DIRR3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 64.70588235294117,
-          "signals": 17,
-          "edge_percent": 14.705882352941174
-        }
-      },
-      "DXCO3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 88.88888888888889,
-          "signals": 9,
-          "edge_percent": 38.888888888888886
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 86.66666666666667,
-          "signals": 15,
-          "edge_percent": 36.66666666666667
-        }
-      },
-      "ECOR3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 87.5,
-          "signals": 8,
-          "edge_percent": 37.5
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 66.66666666666666,
-          "signals": 15,
-          "edge_percent": 16.666666666666657
-        }
-      },
-      "EGIE3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 44.44444444444444,
-          "signals": 9,
-          "edge_percent": -5.555555555555557
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 45.45454545454545,
-          "signals": 22,
-          "edge_percent": -4.545454545454547
-        }
-      },
       "ENEV3": {
         "buy": {
           "threshold": 0.62,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
+          "precision": 60.0,
+          "signals": 5,
+          "edge_percent": 10.0
         },
         "sell": {
-          "threshold": 0.42,
-          "precision": 76.47058823529412,
-          "signals": 17,
-          "edge_percent": 26.470588235294116
+          "threshold": 0.4,
+          "precision": 81.81818181818183,
+          "signals": 11,
+          "edge_percent": 31.818181818181827
         }
       },
       "ENGI11": {
         "buy": {
-          "threshold": 0.6,
+          "threshold": 0.58,
+          "precision": 66.66666666666666,
+          "signals": 6,
+          "edge_percent": 16.666666666666657
+        },
+        "sell": {
+          "threshold": 0.35,
           "precision": 75.0,
           "signals": 8,
           "edge_percent": 25.0
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 64.70588235294117,
-          "signals": 17,
-          "edge_percent": 14.705882352941174
         }
       },
       "EQTL3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 75.0,
+          "threshold": 0.56,
+          "precision": 50.0,
           "signals": 8,
-          "edge_percent": 25.0
+          "edge_percent": 0.0
         },
         "sell": {
-          "threshold": 0.42,
+          "threshold": 0.44,
           "precision": 70.58823529411765,
           "signals": 17,
           "edge_percent": 20.588235294117652
@@ -1588,79 +1588,79 @@
       "EZTC3": {
         "buy": {
           "threshold": 0.65,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
+          "precision": 50.0,
+          "signals": 4,
+          "edge_percent": 0.0
         },
         "sell": {
-          "threshold": 0.4,
-          "precision": 71.42857142857143,
-          "signals": 14,
-          "edge_percent": 21.42857142857143
+          "threshold": 0.44,
+          "precision": 62.5,
+          "signals": 16,
+          "edge_percent": 12.5
         }
       },
       "FLRY3": {
         "buy": {
           "threshold": 0.56,
-          "precision": 66.66666666666666,
+          "precision": 33.33333333333333,
           "signals": 9,
-          "edge_percent": 16.666666666666657
+          "edge_percent": -16.66666666666667
         },
         "sell": {
-          "threshold": 0.35,
-          "precision": 55.55555555555556,
-          "signals": 9,
-          "edge_percent": 5.555555555555557
+          "threshold": 0.42,
+          "precision": 56.25,
+          "signals": 16,
+          "edge_percent": 6.25
         }
       },
       "GGBR4": {
         "buy": {
           "threshold": 0.56,
-          "precision": 54.54545454545454,
-          "signals": 11,
-          "edge_percent": 4.54545454545454
+          "precision": 50.0,
+          "signals": 6,
+          "edge_percent": 0.0
         },
         "sell": {
           "threshold": 0.4,
-          "precision": 68.75,
-          "signals": 16,
-          "edge_percent": 18.75
+          "precision": 70.0,
+          "signals": 10,
+          "edge_percent": 20.0
         }
       },
       "GMAT3": {
         "buy": {
           "threshold": 0.56,
-          "precision": 70.0,
-          "signals": 10,
-          "edge_percent": 20.0
+          "precision": 42.857142857142854,
+          "signals": 7,
+          "edge_percent": -7.142857142857146
         },
         "sell": {
           "threshold": 0.38,
-          "precision": 68.75,
-          "signals": 16,
-          "edge_percent": 18.75
+          "precision": 60.0,
+          "signals": 10,
+          "edge_percent": 10.0
         }
       },
       "GOAU4": {
         "buy": {
-          "threshold": 0.56,
-          "precision": 54.54545454545454,
-          "signals": 11,
-          "edge_percent": 4.54545454545454
+          "threshold": 0.58,
+          "precision": 60.0,
+          "signals": 5,
+          "edge_percent": 10.0
         },
         "sell": {
           "threshold": 0.42,
-          "precision": 70.58823529411765,
-          "signals": 17,
-          "edge_percent": 20.588235294117652
+          "precision": 75.0,
+          "signals": 12,
+          "edge_percent": 25.0
         }
       },
       "GRND3": {
         "buy": {
           "threshold": 0.62,
-          "precision": 50.0,
-          "signals": 8,
-          "edge_percent": 0.0
+          "precision": 75.0,
+          "signals": 4,
+          "edge_percent": 25.0
         },
         "sell": {
           "threshold": 0.38,
@@ -1671,13 +1671,13 @@
       },
       "HAPV3": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 85.71428571428571,
-          "signals": 7,
-          "edge_percent": 35.71428571428571
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
         },
         "sell": {
-          "threshold": 0.35,
+          "threshold": 0.42,
           "precision": 66.66666666666666,
           "signals": 15,
           "edge_percent": 16.666666666666657
@@ -1685,108 +1685,220 @@
       },
       "HYPE3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 61.53846153846154,
-          "signals": 13,
-          "edge_percent": 11.53846153846154
-        }
-      },
-      "IGTI11": {
-        "buy": {
-          "threshold": 0.65,
+          "threshold": 0.58,
           "precision": 71.42857142857143,
           "signals": 7,
           "edge_percent": 21.42857142857143
         },
         "sell": {
-          "threshold": 0.35,
-          "precision": 75.0,
-          "signals": 12,
-          "edge_percent": 25.0
+          "threshold": 0.44,
+          "precision": 53.333333333333336,
+          "signals": 15,
+          "edge_percent": 3.3333333333333357
+        }
+      },
+      "IGTI11": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 44.44444444444444,
+          "signals": 9,
+          "edge_percent": -5.555555555555557
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 56.25,
+          "signals": 16,
+          "edge_percent": 6.25
         }
       },
       "INTB3": {
         "buy": {
           "threshold": 0.62,
-          "precision": 87.5,
-          "signals": 8,
-          "edge_percent": 37.5
+          "precision": 75.0,
+          "signals": 4,
+          "edge_percent": 25.0
         },
         "sell": {
-          "threshold": 0.38,
-          "precision": 76.92307692307693,
-          "signals": 13,
-          "edge_percent": 26.923076923076934
+          "threshold": 0.44,
+          "precision": 66.66666666666666,
+          "signals": 15,
+          "edge_percent": 16.666666666666657
         }
       },
       "IRBR3": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
+          "threshold": 0.62,
+          "precision": 75.0,
+          "signals": 4,
+          "edge_percent": 25.0
         },
         "sell": {
-          "threshold": 0.4,
-          "precision": 73.33333333333333,
-          "signals": 15,
-          "edge_percent": 23.33333333333333
+          "threshold": 0.44,
+          "precision": 50.0,
+          "signals": 16,
+          "edge_percent": 0.0
         }
       },
       "ITUB4": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 85.71428571428571,
-          "signals": 7,
-          "edge_percent": 35.71428571428571
+          "threshold": 0.6,
+          "precision": 40.0,
+          "signals": 5,
+          "edge_percent": -10.0
         },
         "sell": {
-          "threshold": 0.4,
-          "precision": 70.58823529411765,
-          "signals": 17,
-          "edge_percent": 20.588235294117652
+          "threshold": 0.38,
+          "precision": 60.0,
+          "signals": 10,
+          "edge_percent": 10.0
         }
       },
       "KEPL3": {
         "buy": {
-          "threshold": 0.62,
+          "threshold": 0.6,
           "precision": 66.66666666666666,
-          "signals": 9,
+          "signals": 6,
           "edge_percent": 16.666666666666657
         },
         "sell": {
-          "threshold": 0.38,
-          "precision": 42.857142857142854,
-          "signals": 14,
-          "edge_percent": -7.142857142857146
+          "threshold": 0.35,
+          "precision": 22.22222222222222,
+          "signals": 9,
+          "edge_percent": -27.77777777777778
         }
       },
       "KLBN11": {
         "buy": {
-          "threshold": 0.58,
-          "precision": 40.0,
-          "signals": 10,
-          "edge_percent": -10.0
+          "threshold": 0.56,
+          "precision": 60.0,
+          "signals": 5,
+          "edge_percent": 10.0
         },
         "sell": {
-          "threshold": 0.35,
-          "precision": 81.81818181818183,
-          "signals": 11,
-          "edge_percent": 31.818181818181827
+          "threshold": 0.4,
+          "precision": 90.0,
+          "signals": 10,
+          "edge_percent": 40.0
         }
       },
       "LEVE3": {
         "buy": {
           "threshold": 0.56,
-          "precision": 80.0,
+          "precision": 66.66666666666666,
+          "signals": 6,
+          "edge_percent": 16.666666666666657
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 58.333333333333336,
+          "signals": 12,
+          "edge_percent": 8.333333333333336
+        }
+      },
+      "LJQQ3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 6,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 83.33333333333334,
+          "signals": 12,
+          "edge_percent": 33.33333333333334
+        }
+      },
+      "LOGG3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 57.14285714285714,
+          "signals": 7,
+          "edge_percent": 7.142857142857139
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 68.75,
+          "signals": 16,
+          "edge_percent": 18.75
+        }
+      },
+      "LREN3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 28.57142857142857,
+          "signals": 7,
+          "edge_percent": -21.42857142857143
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 61.53846153846154,
+          "signals": 13,
+          "edge_percent": 11.53846153846154
+        }
+      },
+      "LWSA3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 71.42857142857143,
+          "signals": 14,
+          "edge_percent": 21.42857142857143
+        }
+      },
+      "MDIA3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 66.66666666666666,
+          "signals": 9,
+          "edge_percent": 16.666666666666657
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 58.82352941176471,
+          "signals": 17,
+          "edge_percent": 8.82352941176471
+        }
+      },
+      "MGLU3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 70.0,
           "signals": 10,
-          "edge_percent": 30.0
+          "edge_percent": 20.0
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 58.333333333333336,
+          "signals": 12,
+          "edge_percent": 8.333333333333336
+        }
+      },
+      "MOTV3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 10,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 60.0,
+          "signals": 15,
+          "edge_percent": 10.0
+        }
+      },
+      "MOVI3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
         },
         "sell": {
           "threshold": 0.35,
@@ -1795,273 +1907,7 @@
           "edge_percent": 3.8461538461538467
         }
       },
-      "LJQQ3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 83.33333333333334,
-          "signals": 12,
-          "edge_percent": 33.33333333333334
-        }
-      },
-      "LOGG3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 85.71428571428571,
-          "signals": 7,
-          "edge_percent": 35.71428571428571
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 81.81818181818183,
-          "signals": 11,
-          "edge_percent": 31.818181818181827
-        }
-      },
-      "LREN3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 44.44444444444444,
-          "signals": 9,
-          "edge_percent": -5.555555555555557
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 63.1578947368421,
-          "signals": 19,
-          "edge_percent": 13.157894736842103
-        }
-      },
-      "LWSA3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 57.14285714285714,
-          "signals": 7,
-          "edge_percent": 7.142857142857139
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 71.42857142857143,
-          "signals": 14,
-          "edge_percent": 21.42857142857143
-        }
-      },
-      "MDIA3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 55.55555555555556,
-          "signals": 9,
-          "edge_percent": 5.555555555555557
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 62.5,
-          "signals": 16,
-          "edge_percent": 12.5
-        }
-      },
-      "MGLU3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 91.66666666666666,
-          "signals": 12,
-          "edge_percent": 41.66666666666666
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 76.47058823529412,
-          "signals": 17,
-          "edge_percent": 26.470588235294116
-        }
-      },
-      "MOTV3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 70.0,
-          "signals": 10,
-          "edge_percent": 20.0
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 69.23076923076923,
-          "signals": 13,
-          "edge_percent": 19.230769230769226
-        }
-      },
-      "MOVI3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 57.14285714285714,
-          "signals": 7,
-          "edge_percent": 7.142857142857139
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 61.53846153846154,
-          "signals": 13,
-          "edge_percent": 11.53846153846154
-        }
-      },
       "MRVE3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 57.14285714285714,
-          "signals": 7,
-          "edge_percent": 7.142857142857139
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 73.33333333333333,
-          "signals": 15,
-          "edge_percent": 23.33333333333333
-        }
-      },
-      "MULT3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 66.66666666666666,
-          "signals": 12,
-          "edge_percent": 16.666666666666657
-        }
-      },
-      "ORVR3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
-        }
-      },
-      "PCAR3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 80.0,
-          "signals": 10,
-          "edge_percent": 30.0
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 50.0,
-          "signals": 20,
-          "edge_percent": 0.0
-        }
-      },
-      "PETR3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 50.0,
-          "signals": 10,
-          "edge_percent": 0.0
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 47.368421052631575,
-          "signals": 19,
-          "edge_percent": -2.631578947368425
-        }
-      },
-      "PETR4": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 20.0,
-          "signals": 5,
-          "edge_percent": -30.0
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 47.368421052631575,
-          "signals": 19,
-          "edge_percent": -2.631578947368425
-        }
-      },
-      "POMO4": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 69.23076923076923,
-          "signals": 13,
-          "edge_percent": 19.230769230769226
-        }
-      },
-      "PRIO3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 69.23076923076923,
-          "signals": 13,
-          "edge_percent": 19.230769230769226
-        }
-      },
-      "QUAL3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 88.88888888888889,
-          "signals": 9,
-          "edge_percent": 38.888888888888886
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 62.5,
-          "signals": 16,
-          "edge_percent": 12.5
-        }
-      },
-      "RADL3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 50.0,
-          "signals": 8,
-          "edge_percent": 0.0
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 70.58823529411765,
-          "signals": 17,
-          "edge_percent": 20.588235294117652
-        }
-      },
-      "RAIL3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
-        },
-        "sell": {
-          "threshold": 0.38,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
-        }
-      },
-      "RANI3": {
         "buy": {
           "threshold": 0.62,
           "precision": 33.33333333333333,
@@ -2070,31 +1916,129 @@
         },
         "sell": {
           "threshold": 0.44,
-          "precision": 66.66666666666666,
-          "signals": 18,
-          "edge_percent": 16.666666666666657
+          "precision": 56.25,
+          "signals": 16,
+          "edge_percent": 6.25
         }
       },
-      "RAPT4": {
+      "MULT3": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 85.71428571428571,
+          "threshold": 0.58,
+          "precision": 50.0,
+          "signals": 6,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 52.94117647058824,
+          "signals": 17,
+          "edge_percent": 2.941176470588239
+        }
+      },
+      "ORVR3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 75.0,
+          "signals": 8,
+          "edge_percent": 25.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 60.0,
+          "signals": 15,
+          "edge_percent": 10.0
+        }
+      },
+      "PCAR3": {
+        "buy": {
+          "threshold": 0.62,
+          "precision": 75.0,
+          "signals": 4,
+          "edge_percent": 25.0
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 58.333333333333336,
+          "signals": 12,
+          "edge_percent": 8.333333333333336
+        }
+      },
+      "PETR3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 42.857142857142854,
           "signals": 7,
-          "edge_percent": 35.71428571428571
+          "edge_percent": -7.142857142857146
         },
         "sell": {
           "threshold": 0.35,
-          "precision": 84.61538461538461,
-          "signals": 13,
-          "edge_percent": 34.61538461538461
+          "precision": 45.45454545454545,
+          "signals": 11,
+          "edge_percent": -4.545454545454547
         }
       },
-      "RDOR3": {
+      "PETR4": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 85.71428571428571,
-          "signals": 7,
-          "edge_percent": 35.71428571428571
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 42.857142857142854,
+          "signals": 14,
+          "edge_percent": -7.142857142857146
+        }
+      },
+      "POMO4": {
+        "buy": {
+          "threshold": 0.6,
+          "precision": 50.0,
+          "signals": 4,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 57.14285714285714,
+          "signals": 14,
+          "edge_percent": 7.142857142857139
+        }
+      },
+      "PRIO3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 4,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 70.0,
+          "signals": 10,
+          "edge_percent": 20.0
+        }
+      },
+      "QUAL3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 80.0,
+          "signals": 10,
+          "edge_percent": 30.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 66.66666666666666,
+          "signals": 15,
+          "edge_percent": 16.666666666666657
+        }
+      },
+      "RADL3": {
+        "buy": {
+          "threshold": 0.6,
+          "precision": 40.0,
+          "signals": 5,
+          "edge_percent": -10.0
         },
         "sell": {
           "threshold": 0.38,
@@ -2103,189 +2047,343 @@
           "edge_percent": 25.0
         }
       },
-      "RECV3": {
+      "RAIL3": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 60.0,
-          "signals": 5,
-          "edge_percent": 10.0
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 81.25,
-          "signals": 16,
-          "edge_percent": 31.25
-        }
-      },
-      "RENT3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 64.70588235294117,
-          "signals": 17,
-          "edge_percent": 14.705882352941174
-        }
-      },
-      "SANB11": {
-        "buy": {
-          "threshold": 0.65,
+          "threshold": 0.6,
           "precision": 83.33333333333334,
           "signals": 6,
           "edge_percent": 33.33333333333334
         },
         "sell": {
-          "threshold": 0.42,
-          "precision": 70.58823529411765,
-          "signals": 17,
-          "edge_percent": 20.588235294117652
+          "threshold": 0.4,
+          "precision": 75.0,
+          "signals": 12,
+          "edge_percent": 25.0
         }
       },
-      "SBSP3": {
+      "RANI3": {
         "buy": {
-          "threshold": 0.58,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
+          "threshold": 0.62,
+          "precision": 50.0,
+          "signals": 4,
+          "edge_percent": 0.0
         },
         "sell": {
-          "threshold": 0.42,
-          "precision": 64.70588235294117,
-          "signals": 17,
-          "edge_percent": 14.705882352941174
-        }
-      },
-      "SIMH3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 57.14285714285714,
-          "signals": 7,
-          "edge_percent": 7.142857142857139
-        },
-        "sell": {
-          "threshold": 0.42,
+          "threshold": 0.44,
           "precision": 78.57142857142857,
           "signals": 14,
           "edge_percent": 28.57142857142857
         }
       },
-      "SLCE3": {
+      "RAPT4": {
         "buy": {
-          "threshold": 0.65,
+          "threshold": 0.58,
+          "precision": 50.0,
+          "signals": 6,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 70.58823529411765,
+          "signals": 17,
+          "edge_percent": 20.588235294117652
+        }
+      },
+      "RDOR3": {
+        "buy": {
+          "threshold": 0.6,
           "precision": 75.0,
           "signals": 4,
           "edge_percent": 25.0
         },
         "sell": {
+          "threshold": 0.38,
+          "precision": 70.0,
+          "signals": 10,
+          "edge_percent": 20.0
+        }
+      },
+      "RECV3": {
+        "buy": {
+          "threshold": 0.6,
+          "precision": 25.0,
+          "signals": 4,
+          "edge_percent": -25.0
+        },
+        "sell": {
+          "threshold": 0.35,
+          "precision": 72.72727272727273,
+          "signals": 11,
+          "edge_percent": 22.727272727272734
+        }
+      },
+      "RENT3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 64.28571428571429,
+          "signals": 14,
+          "edge_percent": 14.285714285714292
+        }
+      },
+      "SANB11": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 60.0,
+          "signals": 5,
+          "edge_percent": 10.0
+        },
+        "sell": {
           "threshold": 0.44,
-          "precision": 68.42105263157895,
-          "signals": 19,
-          "edge_percent": 18.421052631578945
+          "precision": 56.25,
+          "signals": 16,
+          "edge_percent": 6.25
+        }
+      },
+      "SBSP3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 54.54545454545454,
+          "signals": 11,
+          "edge_percent": 4.54545454545454
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 53.333333333333336,
+          "signals": 15,
+          "edge_percent": 3.3333333333333357
+        }
+      },
+      "SIMH3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 55.55555555555556,
+          "signals": 9,
+          "edge_percent": 5.555555555555557
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 73.33333333333333,
+          "signals": 15,
+          "edge_percent": 23.33333333333333
+        }
+      },
+      "SLCE3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 42.857142857142854,
+          "signals": 7,
+          "edge_percent": -7.142857142857146
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 68.75,
+          "signals": 16,
+          "edge_percent": 18.75
         }
       },
       "SMFT3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
+          "threshold": 0.56,
+          "precision": 66.66666666666666,
+          "signals": 9,
+          "edge_percent": 16.666666666666657
         },
         "sell": {
-          "threshold": 0.35,
-          "precision": 69.23076923076923,
-          "signals": 13,
-          "edge_percent": 19.230769230769226
+          "threshold": 0.4,
+          "precision": 70.58823529411765,
+          "signals": 17,
+          "edge_percent": 20.588235294117652
         }
       },
       "SMTO3": {
         "buy": {
           "threshold": 0.56,
-          "precision": 50.0,
-          "signals": 10,
-          "edge_percent": 0.0
+          "precision": 0.0,
+          "signals": 4,
+          "edge_percent": -50.0
         },
         "sell": {
-          "threshold": 0.42,
-          "precision": 60.0,
-          "signals": 20,
-          "edge_percent": 10.0
+          "threshold": 0.35,
+          "precision": 75.0,
+          "signals": 12,
+          "edge_percent": 25.0
         }
       },
       "SUZB3": {
         "buy": {
-          "threshold": 0.56,
-          "precision": 50.0,
-          "signals": 10,
-          "edge_percent": 0.0
+          "threshold": 0.62,
+          "precision": 100.0,
+          "signals": 4,
+          "edge_percent": 50.0
         },
         "sell": {
           "threshold": 0.44,
-          "precision": 64.70588235294117,
-          "signals": 17,
-          "edge_percent": 14.705882352941174
+          "precision": 64.28571428571429,
+          "signals": 14,
+          "edge_percent": 14.285714285714292
         }
       },
       "TAEE11": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 83.33333333333334,
-          "signals": 6,
-          "edge_percent": 33.33333333333334
+          "threshold": 0.56,
+          "precision": 57.14285714285714,
+          "signals": 7,
+          "edge_percent": 7.142857142857139
         },
         "sell": {
           "threshold": 0.44,
-          "precision": 57.14285714285714,
-          "signals": 21,
-          "edge_percent": 7.142857142857139
+          "precision": 61.111111111111114,
+          "signals": 18,
+          "edge_percent": 11.111111111111114
         }
       },
       "TEND3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 60.0,
-          "signals": 5,
-          "edge_percent": 10.0
+          "threshold": 0.56,
+          "precision": 25.0,
+          "signals": 4,
+          "edge_percent": -25.0
         },
         "sell": {
-          "threshold": 0.42,
-          "precision": 45.0,
-          "signals": 20,
-          "edge_percent": -5.0
+          "threshold": 0.35,
+          "precision": 42.857142857142854,
+          "signals": 14,
+          "edge_percent": -7.142857142857146
         }
       },
       "TIMS3": {
         "buy": {
-          "threshold": 0.58,
+          "threshold": 0.56,
           "precision": 71.42857142857143,
           "signals": 7,
           "edge_percent": 21.42857142857143
         },
         "sell": {
-          "threshold": 0.35,
-          "precision": 60.0,
-          "signals": 5,
-          "edge_percent": 10.0
+          "threshold": 0.44,
+          "precision": 62.5,
+          "signals": 16,
+          "edge_percent": 12.5
         }
       },
       "TOTS3": {
         "buy": {
           "threshold": 0.56,
-          "precision": 50.0,
-          "signals": 12,
-          "edge_percent": 0.0
+          "precision": 37.5,
+          "signals": 8,
+          "edge_percent": -12.5
         },
         "sell": {
-          "threshold": 0.35,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
+          "threshold": 0.44,
+          "precision": 58.82352941176471,
+          "signals": 17,
+          "edge_percent": 8.82352941176471
         }
       },
       "TTEN3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 28.57142857142857,
+          "signals": 7,
+          "edge_percent": -21.42857142857143
+        },
+        "sell": {
+          "threshold": 0.35,
+          "precision": 57.14285714285714,
+          "signals": 7,
+          "edge_percent": 7.142857142857139
+        }
+      },
+      "UGPA3": {
+        "buy": {
+          "threshold": 0.58,
+          "precision": 83.33333333333334,
+          "signals": 6,
+          "edge_percent": 33.33333333333334
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 61.53846153846154,
+          "signals": 13,
+          "edge_percent": 11.53846153846154
+        }
+      },
+      "USIM5": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 50.0,
+          "signals": 6,
+          "edge_percent": 0.0
+        },
+        "sell": {
+          "threshold": 0.4,
+          "precision": 56.25,
+          "signals": 16,
+          "edge_percent": 6.25
+        }
+      },
+      "VALE3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 0.0,
+          "signals": 3,
+          "edge_percent": -50.0
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 68.75,
+          "signals": 16,
+          "edge_percent": 18.75
+        }
+      },
+      "VAMO3": {
+        "buy": {
+          "threshold": 0.56,
+          "precision": 62.5,
+          "signals": 8,
+          "edge_percent": 12.5
+        },
+        "sell": {
+          "threshold": 0.42,
+          "precision": 47.05882352941176,
+          "signals": 17,
+          "edge_percent": -2.941176470588239
+        }
+      },
+      "VBBR3": {
+        "buy": {
+          "threshold": 0.6,
+          "precision": 66.66666666666666,
+          "signals": 6,
+          "edge_percent": 16.666666666666657
+        },
+        "sell": {
+          "threshold": 0.38,
+          "precision": 69.23076923076923,
+          "signals": 13,
+          "edge_percent": 19.230769230769226
+        }
+      },
+      "VIVA3": {
+        "buy": {
+          "threshold": 0.6,
+          "precision": 33.33333333333333,
+          "signals": 6,
+          "edge_percent": -16.66666666666667
+        },
+        "sell": {
+          "threshold": 0.44,
+          "precision": 62.5,
+          "signals": 16,
+          "edge_percent": 12.5
+        }
+      },
+      "VIVT3": {
         "buy": {
           "threshold": 0.56,
           "precision": 77.77777777777779,
@@ -2294,146 +2392,48 @@
         },
         "sell": {
           "threshold": 0.44,
-          "precision": 65.0,
-          "signals": 20,
-          "edge_percent": 15.0
-        }
-      },
-      "UGPA3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 54.54545454545454,
-          "signals": 22,
-          "edge_percent": 4.54545454545454
-        }
-      },
-      "USIM5": {
-        "buy": {
-          "threshold": 0.58,
-          "precision": 55.55555555555556,
-          "signals": 9,
-          "edge_percent": 5.555555555555557
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 72.72727272727273,
-          "signals": 11,
-          "edge_percent": 22.727272727272734
-        }
-      },
-      "VALE3": {
-        "buy": {
-          "threshold": 0.6,
-          "precision": 40.0,
-          "signals": 5,
-          "edge_percent": -10.0
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 59.09090909090909,
-          "signals": 22,
-          "edge_percent": 9.090909090909093
-        }
-      },
-      "VAMO3": {
-        "buy": {
-          "threshold": 0.65,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
-        },
-        "sell": {
-          "threshold": 0.42,
-          "precision": 50.0,
-          "signals": 16,
-          "edge_percent": 0.0
-        }
-      },
-      "VBBR3": {
-        "buy": {
-          "threshold": 0.62,
-          "precision": 66.66666666666666,
-          "signals": 9,
-          "edge_percent": 16.666666666666657
-        },
-        "sell": {
-          "threshold": 0.4,
-          "precision": 55.00000000000001,
-          "signals": 20,
-          "edge_percent": 5.000000000000007
-        }
-      },
-      "VIVA3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 54.54545454545454,
-          "signals": 11,
-          "edge_percent": 4.54545454545454
-        },
-        "sell": {
-          "threshold": 0.35,
-          "precision": 66.66666666666666,
-          "signals": 12,
-          "edge_percent": 16.666666666666657
-        }
-      },
-      "VIVT3": {
-        "buy": {
-          "threshold": 0.56,
-          "precision": 71.42857142857143,
-          "signals": 7,
-          "edge_percent": 21.42857142857143
-        },
-        "sell": {
-          "threshold": 0.44,
-          "precision": 40.0,
-          "signals": 20,
-          "edge_percent": -10.0
+          "precision": 52.94117647058824,
+          "signals": 17,
+          "edge_percent": 2.941176470588239
         }
       },
       "VULC3": {
         "buy": {
-          "threshold": 0.65,
-          "precision": 57.14285714285714,
-          "signals": 7,
-          "edge_percent": 7.142857142857139
+          "threshold": 0.56,
+          "precision": 16.666666666666664,
+          "signals": 6,
+          "edge_percent": -33.333333333333336
         },
         "sell": {
-          "threshold": 0.4,
-          "precision": 92.85714285714286,
-          "signals": 14,
-          "edge_percent": 42.85714285714286
+          "threshold": 0.44,
+          "precision": 81.25,
+          "signals": 16,
+          "edge_percent": 31.25
         }
       },
       "WEGE3": {
         "buy": {
-          "threshold": 0.56,
-          "precision": 72.72727272727273,
-          "signals": 11,
-          "edge_percent": 22.727272727272734
+          "threshold": 0.62,
+          "precision": 100.0,
+          "signals": 4,
+          "edge_percent": 50.0
         },
         "sell": {
           "threshold": 0.42,
-          "precision": 64.70588235294117,
-          "signals": 17,
-          "edge_percent": 14.705882352941174
+          "precision": 72.72727272727273,
+          "signals": 11,
+          "edge_percent": 22.727272727272734
         }
       },
       "YDUQ3": {
         "buy": {
-          "threshold": 0.62,
-          "precision": 75.0,
-          "signals": 8,
-          "edge_percent": 25.0
+          "threshold": 0.56,
+          "precision": 66.66666666666666,
+          "signals": 9,
+          "edge_percent": 16.666666666666657
         },
         "sell": {
-          "threshold": 0.38,
+          "threshold": 0.44,
           "precision": 63.1578947368421,
           "signals": 19,
           "edge_percent": 13.157894736842103
